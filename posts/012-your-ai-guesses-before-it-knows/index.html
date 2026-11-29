@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your AI guesses before it knows — AI Anchor Daily #012</title>
+<meta name="description" content="A new paper finds that AI agents on long tasks often commit to an answer before they have enough evidence, even while their own stated belief still names several possible answers. A training method that rewards &quot;knowing when the evidence is enough&quot; sharply reduced this.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">Paper Decoded</span> #012 · November 27, 2026</p>
+  <h1>Your AI guesses before it knows</h1>
+  <p class="tldr"><strong>TL;DR</strong> A new paper finds that AI agents on long tasks often commit to an answer before they have enough evidence, even while their own stated belief still names several possible answers. A training method that rewards "knowing when the evidence is enough" sharply reduced this.</p>
+  <article>
+<h2>The story</h2>
+<p>In "Lazy Agents Answer Against Their Own Beliefs" (arXiv, November 24, 2026), Richmond Sin Jing Xuan, Peilin Feng, Wenbin Wang and Soujanya Poria study AI agents that explore a puzzle step by step. The usual way to train such agents rewards only the final answer, so a lucky guess earns the same reward as an answer backed by evidence. That gives the agent no reason to learn when to stop looking.</p>
+<p>Their method, Reinforcement Learning with Verifiable Beliefs (RLVB), uses the fact that during training the simulator knows exactly which answers are still possible at each step. It rewards the agent for continuing to explore while several answers remain possible, and for committing once the evidence is enough. It needs no AI judge and never reads the agent's own written belief.</p>
+<h2>Key results (author-reported)</h2>
+<ul>
+<li>New benchmark "Pro Worlds": visual puzzles where the agent sees a large world through a small window.</li>
+<li>Three vision-language models on three benchmarks, two never seen in training: RLVB improved the base model in all nine settings, by 17.1% on average.</li>
+<li>Standard outcome-reward training (GRPO and PPO) fell below the base model on average.</li>
+<li>RLVB beat PPO with a process reward from an LLM judge by 9.3% on average, using 1.6 times fewer GPU-hours.</li>
+<li>The trained agent answered with sufficient evidence in 51%, 12% and 74% of episodes, against 8%, 0.4% and 36% for the base model.</li>
+<li>It committed at only 0.1–2.2% of the turns where evidence was insufficient, against 3–68% for the base model.</li>
+</ul>
+<h2>Why it matters</h2>
+<p>Confident wrong answers are one of the main reasons people get bad results from AI. Training agents to "look before they leap" targets that directly. The caveats: these are puzzle environments with a simulator that knows the truth, which real-world tasks don't have, and the results are not yet peer reviewed.</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<ul>
+<li>Ask your AI to list what it still needs to know before answering.</li>
+<li>Ask how confident it is and why, and for the evidence behind its answer.</li>
+<li>When it lists several possibilities, ask what would settle the question.</li>
+</ul>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://arxiv.org/abs/2611.32884">arXiv 2611.32884: Lazy Agents Answer Against Their Own Beliefs</a> (Nov 24, 2026)</li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>
