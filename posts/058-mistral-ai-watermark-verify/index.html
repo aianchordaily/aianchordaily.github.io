@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mistral now hides a watermark in its AI output, and you can check it — AI Anchor Daily #058</title>
+<meta name="description" content="On Dec 2, 2026, Mistral started marking AI output with an invisible watermark and signed metadata, and opened a public page to check files.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">Big News, Plain Words</span> #058 · December 3, 2026</p>
+  <h1>Mistral now hides a watermark in its AI output, and you can check it</h1>
+  <p class="tldr"><strong>TL;DR</strong> On Dec 2, 2026, Mistral started marking AI output with an invisible watermark and signed metadata, and opened a public page to check files.</p>
+  <article>
+<h2>The story</h2>
+<p>Mistral uses two independent layers. The watermark is an imperceptible statistical signal in the tokens the model generates. The metadata is a digital signature and timestamp following the C2PA standard, added to supported file types. Marking is always on in Vibe (for Mistral and third-party models there, except OCR and speech-transcription models) and off by default in the API and Studio, where it is a per-request parameter. Detection is available through an API and the public page mistral.ai/verify. Mistral names the EU AI Act among the rules this supports.</p>
+<h2>Caveats (from Mistral)</h2>
+<p>detection is statistical and more reliable on longer text; false negatives and false positives are possible; if part of a document is AI-generated, the whole document may be flagged; and the tool only detects Mistral's own marks.</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>a watermark check is a clue, not a verdict. Never accuse someone of using AI from a single check.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<p>Mistral, "Content authenticity and detection tools for generative AI transparency" (Dec 2, 2026); mistral.ai/verify.</p>
+<ul>
+<li><a href="https://mistral.ai/news/content-authenticity/">mistral.ai</a></li>
+<li><a href="https://mistral.ai/verify">mistral.ai</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>

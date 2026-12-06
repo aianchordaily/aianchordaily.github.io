@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New for builders: Google now sends old Gemini 2.5 requests to newer models (from Dec 1) — AI Anchor Daily #030</title>
+<meta name="description" content="Starting Dec 1, 2026, the Gemini Developer API sends Gemini 2.5 Pro and 2.5 Flash requests to newer Gemini 3.x models and bills them at the newer rates. Some old request settings now fail with an error and others are ignored, so anyone with a Gemini 2.5 app should pin a new model and test.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">Builder&#x27;s Corner</span> #030 · December 1, 2026</p>
+  <h1>New for builders: Google now sends old Gemini 2.5 requests to newer models (from Dec 1)</h1>
+  <p class="tldr"><strong>TL;DR</strong> Starting Dec 1, 2026, the Gemini Developer API sends Gemini 2.5 Pro and 2.5 Flash requests to newer Gemini 3.x models and bills them at the newer rates. Some old request settings now fail with an error and others are ignored, so anyone with a Gemini 2.5 app should pin a new model and test.</p>
+  <article>
+<h2>The story</h2>
+<p>In a Nov 2 note in its Firebase release notes, Google said that from Dec 1 requests on the Gemini Developer API ("Google AI") will be rerouted:
+- <code>gemini-2.5-pro</code> → <code>gemini-3.8-flash</code> (note: a "Pro" name now lands on a "Flash" model)
+- <code>gemini-2.5-flash</code> → <code>gemini-3.5-flash-lite</code>
+- <code>gemini-2.5-flash-lite</code>: no changes "at this time"</p>
+<p>You are billed at the newer model's rates. On Google Cloud (the Agent Platform Gemini API, formerly Vertex AI), the 2.5 general models were already shut down on Oct 20, 2026, so "Flash-Lite is safe" only applies to the Developer API.</p>
+<h2>What breaks</h2>
+<p>Per Google's notes:
+- For 2.5 Pro traffic now served by 3.8 Flash, <code>frequencyPenalty</code>, <code>presencePenalty</code> and <code>candidateCount</code> return a 400 ("bad request") error.
+- Gemini 3.x general models ignore <code>temperature</code>, <code>topK</code> and <code>topP</code> (the dials for how varied answers are). Google says to remove them.
+- A request whose last turn is pre-filled as the model's reply returns 400, and thinking level <code>MINIMAL</code> on 3.8 Flash returns 400.
+- Thinking budgets still work but are discouraged; Google recommends <code>thinkingLevel</code>.</p>
+<h2>What to do (our example, not tested)</h2>
+<pre><code class="language-js">// 1. Search your project for &quot;gemini-2.5&quot;
+// 2. Choose the replacement yourself, e.g.:
+const model = &quot;gemini-3.8-flash&quot;;
+// 3. Remove temperature, topP, topK, penalties and candidateCount
+const generationConfig = { maxOutputTokens: 200 };
+// 4. Test your prompts and compare answers before users notice
+</code></pre>
+<p>Google's own notes name <code>gemini-4-argon</code>, <code>gemini-4-hydrogen</code>, <code>gemini-3.8-flash</code> and <code>gemini-3.5-flash-lite</code> as options. Third-party sites list new prices; we haven't confirmed them on a Google page yet, so check Google's pricing page before you budget.</p>
+<h2>Why it matters</h2>
+<p>Apps can change behaviour without anyone touching the code. The consumer Gemini app is not mentioned in Google's note.</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>If you built anything on Gemini 2.5 Pro or Flash, test it today, choose your model on purpose, and clean out old settings.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://firebase.google.com/support/releases#gemini-2-5-models-rerouted-to-3-x">Firebase release notes: Gemini 2.5 models rerouted to 3.x</a></li>
+<li><a href="https://firebase.google.com/docs/ai-logic/models">Firebase AI Logic: models</a></li>
+<li><a href="https://firebase.google.com/docs/ai-logic/model-parameters#unsupported-parameters">Firebase AI Logic: unsupported parameters</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>

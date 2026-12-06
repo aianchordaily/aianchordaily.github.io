@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon just gave away a coding AI: meet Ergo, a free open-weights model — AI Anchor Daily #052</title>
+<meta name="description" content="Amazon released Ergo, an open-weights AI model built for coding and agent work. You can download it free from Hugging Face or rent it on Amazon Bedrock at $1 per million input tokens and $3 per million output tokens. On Amazon&#x27;s own tests it leads other open models, but the best closed models stay well ahead on hard, long tasks.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">Model Drop</span> #052 · December 3, 2026</p>
+  <h1>Amazon just gave away a coding AI: meet Ergo, a free open-weights model</h1>
+  <p class="tldr"><strong>TL;DR</strong> Amazon released Ergo, an open-weights AI model built for coding and agent work. You can download it free from Hugging Face or rent it on Amazon Bedrock at $1 per million input tokens and $3 per million output tokens. On Amazon's own tests it leads other open models, but the best closed models stay well ahead on hard, long tasks.</p>
+  <article>
+<h2>The story</h2>
+<p>On Dec 1, 2026, during AWS re:Invent, Amazon Frontier Model Research published "Introducing Amazon Ergo". Amazon calls it "an agentic reasoning model built for real-world work", designed for enterprise agents and software development, and one of the fastest and lowest-cost models available.</p>
+<h2>The specs</h2>
+<p>Ergo is a mixture-of-experts transformer: each token passes through only part of the network. It has 1.1 trillion parameters in total but uses 55 billion per token. (Parameters are the model's learned settings; tokens are small chunks of words.) It reads up to 1 million tokens and writes up to 128,000 in one go. Amazon says it built the training infrastructure from scratch in 11 months.</p>
+<h2>The scores (mostly Amazon's own runs)</h2>
+<ul>
+<li>DeepSWE (coding, pass@1): Kimi K3.1 Pro 77.9, Ergo 74.2, Opus 5.5 71.3, GPT-6 Astra 71.2, GLM 5.3 69.5.</li>
+<li>AutomationBench-AA (independently run public leaderboard): Kimi K3.1 Pro 73.3, Ergo 70.0, Opus 5.5 69.5, GPT-6 Astra 68.5.</li>
+<li>Terminal-Bench Science 0.1: GPT-6 Astra 67.9, Opus 5.5 61.2, Kimi K3.1 Pro 35.7, Ergo 21.3.</li>
+<li>Amazon's held-out real tasks (AI SWE, FMR-Bench): Ergo 65.4 vs Kimi K3.1 Pro 58.6 (best other open model); closed models Opus 5.5 85.3 and GPT-6 Astra 80.8.</li>
+<li>Per task on AI SWE: 14.3 minutes and $1.41, vs 21.7 minutes and $1.58 for Kimi K3.1 Pro.
+Amazon says Ergo ranks first among U.S. open-weights models on all seven coding benchmarks it reports.</li>
+</ul>
+<h2>Price and speed</h2>
+<p>On Bedrock: $1 per million input tokens, $0.03 cached input, $3 output, and over 400 output tokens per second on AWS Trainium3. A "Turbo mode" on a new Trainium3SR chip reaches 2,200 tokens per second; it's in limited preview, price later. Amazon says Bedrock keeps zero data: prompts and outputs aren't stored or used for training.</p>
+<h2>How to get it</h2>
+<p>Download from Hugging Face (Amazon-FMR/Ergo) and serve it with vLLM or SGLang; use it inside Claude Code, Codex, OpenCode or Kiro; or fine-tune and host it on Amazon SageMaker AI.</p>
+<h2>The licence</h2>
+<p>The Amazon Ergo Open-Weights License lets anyone use, run, modify, fine-tune, distribute and sell copies, under an acceptable use policy. One condition: if your company runs a "Model as a Service" business (selling others API access to models) and makes over $20 million a year, you need a separate written agreement with Amazon. Internal use, research and building your own product features are not affected.</p>
+<h2>Caveats</h2>
+<p>Most scores are Amazon's own runs; only AutomationBench-AA comes from an independent leaderboard. The closed frontier models stay far ahead on long tasks. "Fastest" depends on Amazon's own chips. We haven't run Ergo ourselves.</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>Strong free models push prices down for every AI app. If you build software, Ergo is worth a test on your own tasks before you pay for a bigger model.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://www.aboutamazon.com/amazon-ergo">Amazon: Introducing Amazon Ergo (Dec 1, 2026)</a></li>
+<li><a href="https://huggingface.co/Amazon-FMR/Ergo">Hugging Face: Amazon-FMR/Ergo</a></li>
+<li><a href="https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md">Amazon Ergo Open-Weights License</a></li>
+<li><a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html">Amazon Bedrock model card: Amazon Ergo 1.0</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>

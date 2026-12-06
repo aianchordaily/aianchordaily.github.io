@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New for builders at re:Invent: AI spending limits per person, and Claude in your own data center — AI Anchor Daily #055</title>
+<meta name="description" content="At AWS re:Invent, Amazon announced Bedrock Gateway (dollar budgets per user, group or role, enforced before a request reaches a model) and smart routing (each request goes to the best-fit model in a family). Anthropic announced Claude on premises through AWS AI Factories and Claude Managed Agents for Amazon Bedrock.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">Builder&#x27;s Corner</span> #055 · December 4, 2026</p>
+  <h1>New for builders at re:Invent: AI spending limits per person, and Claude in your own data center</h1>
+  <p class="tldr"><strong>TL;DR</strong> At AWS re:Invent, Amazon announced Bedrock Gateway (dollar budgets per user, group or role, enforced before a request reaches a model) and smart routing (each request goes to the best-fit model in a family). Anthropic announced Claude on premises through AWS AI Factories and Claude Managed Agents for Amazon Bedrock.</p>
+  <article>
+<h2>Amazon Bedrock Gateway (gated preview, Dec 1, 2026)</h2>
+<p>Companies can set a dollar spending limit for each user, group or AWS IAM role. When a limit is reached, requests stop before they reach a model; Bedrock can also alert an administrator or stop all Bedrock spend in the account. Every limit change is recorded in AWS CloudTrail, and each response shows how much budget is left. It connects to sign-in systems like Okta or Microsoft Entra ID, or AWS IAM, so spend can be traced to a user and application. One gateway can be shared across AWS accounts, and it also supports models outside Bedrock, including other providers and self-hosted models.</p>
+<h2>Smart routing (gated preview)</h2>
+<p>Each request is sent to a model within a family based on how complex it is and the customer's cost and quality goals. Amazon reports comparable quality at 40% to 50% lower inference cost than always using the most capable model, in early results; Monday.com reported 57% lower cost on its internal benchmark. To start, you replace the model ID in your code with a router ID, and you can first run it as a test on real traffic to see which model it would pick and the savings. In preview it works with models from Anthropic and OpenAI.</p>
+<h2>Claude via AWS AI Factories (Anthropic, Dec 2, 2026)</h2>
+<p>For organizations that must keep sensitive data in their own data centers, AWS and Anthropic are bringing Claude on premises for the first time. Customers get Claude Opus, Sonnet and Haiku; access to Claude Fable varies by geography. Inference runs entirely in the customer's data center, so prompts and outputs stay on premises by default.</p>
+<h2>Claude Managed Agents for Amazon Bedrock (public preview)</h2>
+<p>AWS operates the environment for agents that work for hours and saves their progress, under the IAM and CloudTrail controls teams already use. Anthropic notes its Enterprise Frontier Safeguards don't currently cover Managed Agents sessions.</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>If your company is scaling AI, budgets per person and automatic model choice are becoming built-in features rather than custom projects. Regulated teams now have an on-premises route to Claude.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs">Amazon: New cost controls and smart routing in Amazon Bedrock (Dec 1, 2026)</a></li>
+<li><a href="https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws">Anthropic: New ways to build with Claude on AWS (Dec 2, 2026)</a></li>
+<li><a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories">Anthropic: Run Claude on premises via AWS AI Factories</a></li>
+<li><a href="https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock">Anthropic: Claude Managed Agents for Amazon Bedrock</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>

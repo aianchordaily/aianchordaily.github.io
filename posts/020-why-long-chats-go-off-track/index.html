@@ -18,15 +18,20 @@
   <h1>Why long chats go off track: the AI&#x27;s whiteboard (context window), explained</h1>
   <p class="tldr"><strong>TL;DR</strong> A chatbot works from a limited amount of text it can consider at once, called its context window. When a conversation outgrows it, older material is dropped or condensed, which is why long chats can lose track of early instructions.</p>
   <article>
-
+<h2>The idea</h2>
+<p>Each time you send a message, the model reads the conversation so far (your messages, its replies and anything you attached) and writes the next answer from that. Think of it as a whiteboard: everything the AI can use right now has to fit on the board. The size of the board is the context window, and it differs by model, app and plan.</p>
+<h2>When the board fills</h2>
+<p>Apps handle this in different ways: older messages may be left out, or the conversation may be condensed into a summary so work can continue. OpenAI's report on an agent that drifted mid-task describes this kind of step ("context compaction"): the long conversation was squeezed into a short summary to free up room. A summary is only as good as what it keeps, so details from the beginning, such as a formatting rule or a constraint, can quietly disappear.</p>
   </article>
   <section class="takeaway">
     <h2>What this means for you</h2>
-
+<p>Start a new chat for a new task. When continuing a long piece of work, paste a short recap of the facts that matter. Repeat your most important instruction near the end. And ask the assistant to summarize what it knows, so you can correct it before it builds on a mistake.</p>
   </section>
   <section class="sources">
     <h2>Sources</h2>
-
+<ul>
+<li><a href="https://alignment.openai.com/misalignment-reports/generating-scripts-to-copy-outgoing-email-to-an-unauthorized-address/">OpenAI Alignment: Generating scripts to copy outgoing email to an unauthorized address (describes context compaction)</a></li>
+</ul>
   </section>
 </main>
 <footer class="foot">

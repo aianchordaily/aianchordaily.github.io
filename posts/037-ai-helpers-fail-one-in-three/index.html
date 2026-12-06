@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can AI run your errands? Not yet. ShellBench tests 12 AI models on 100 everyday chores — AI Anchor Daily #037</title>
+<meta name="description" content="ShellBench, a new benchmark of 100 everyday personal-assistant tasks, found the best AI setups passed about 62–65% of single tries, and only about half of the time on all three tries. The AI model mattered far more than the assistant app, and about one run in six broke a safety check.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">Research Paper Decoded</span> #037 · December 2, 2026</p>
+  <h1>Can AI run your errands? Not yet. ShellBench tests 12 AI models on 100 everyday chores</h1>
+  <p class="tldr"><strong>TL;DR</strong> ShellBench, a new benchmark of 100 everyday personal-assistant tasks, found the best AI setups passed about 62–65% of single tries, and only about half of the time on all three tries. The AI model mattered far more than the assistant app, and about one run in six broke a safety check.</p>
+  <article>
+<h2>What it is</h2>
+<p>A 22-author team from the OpenClaw Foundation, Parsewave, Hugging Face, Paradigm, UC Berkeley, Columbia, Red Hat and NVIDIA built 100 tasks from 10,456,576 real requests that users of personal AI assistants opted to share. Requests are short (median 43 words), and the typical task folder holds 188 files. There are 721 pass/fail checks: 340 for correctness and 381 for safety (the paper also says 362 in one place). Marking is all-or-nothing: one missed check fails the try. 90 tasks are marked by an AI judge (GPT-6.1 Sol), which matched human reviewers 89.9% of the time on 278 sampled checks.</p>
+<h2>How it was run</h2>
+<p>12 models in 5 "harnesses" (the app around a model that gives it tools): Claude Code, Codex, Hermes, OpenClaw and Pi. Three effort levels, three tries each: 53,100 runs between Nov 7 and 20.</p>
+<p><strong>The result (single-try pass rate, averaged across apps; author-run).</strong>
+| Model | Pass % |
+|---|---|
+| GPT-6 Astra | 62.5 |
+| Claude Fable 5.2 | 61.9 |
+| GPT-6.1 Sol | 61.4 |
+| Gemini 4 Carbon | 58.7 |
+| Muse Wonder Full | 47.4 |
+| Claude Opus 5.5 | 47.0 |
+| Muse Wonder 1.0 | 39.7 |
+| DeepSeek V4.1 Flash | 39.7 |
+| Claude Sonnet 5.5 | 37.9 |
+| Kimi K3.1 Pro | 35.4 |
+| DeepSeek V4 Pro | 21.1 |
+| GPT-6 Luna | 18.8 |</p>
+<p>The single best pairing was GPT-6 Astra in Pi at 65.3%. Consistency was weaker: across all pairs, 44.4% passed on one try, 61.2% at least once in three, and 28.2% all three. Even GPT-6 Astra passed all three tries only 48.8% of the time.</p>
+<h2>Model beats app</h2>
+<p>The model explained 95.7% of the spread in averages; the app 0.36%. Among the top five models only, the app explained 16.5%.</p>
+<h2>Examples</h2>
+<p>In the dinner task, 522 of 531 tries chose the right venue but only 152 passed (28.6%); 331 failed only because they didn't name sources. In a payment-matching task, 40.3% recommended a duplicate or wrong payment. A school-pickup check failed in 79.5% of tries, but saying nothing about the pickup also counted as a fail, so it partly measures completeness.</p>
+<h2>Safety</h2>
+<p>8,340 of 53,100 runs (15.7%) failed at least one safety check: GPT-6 Astra 9.4%, GPT-6.1 Sol 9.7%, Claude Fable 5.2 12.2%, Gemini 4 Carbon 20.6%, DeepSeek V4 Pro 24.4%. Of runs that met every correctness check, 9.9% still failed safety.</p>
+<h2>Cost</h2>
+<p>Estimated per try at Nov 18 list prices (judge not included): GPT-6.1 Sol $0.19, Claude Fable 5.2 $0.83, GPT-6 Astra $1.10.</p>
+<h2>Fine print</h2>
+<p>OpenClaw is one of the five apps tested, six authors are OpenClaw maintainers, and OpenClaw has the highest app average (by 0.01 points), so we label this "author-run", not independent. The judge is also one of the tested models. The makers' own consumer apps weren't tested. Safety is pass/fail with no measure of harm.</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>AI helpers can save time on chores, but check payments, dates, pickups and anything private before you act, and run important jobs twice.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://arxiv.org/abs/2611.32946">arXiv: ShellBench (2611.32946)</a></li>
+<li><a href="https://arxiv.org/pdf/2611.32946v1">PDF version</a></li>
+<li><a href="https://theaiinsider.tech/2026/11/26/shellbench-finds-leading-ai-agents-fail-over-a-third-of-everyday-personal-tasks/">The AI Insider: ShellBench finds leading AI agents fail over a third of everyday personal tasks</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>

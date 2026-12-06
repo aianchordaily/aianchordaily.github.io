@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Did AI break the internet&#x27;s lock? A viral rumor, Musk&#x27;s reply, and what experts actually found — AI Anchor Daily #034</title>
+<meta name="description" content="A rumor that an AI lab had broken RSA-2048 spread on X, and Elon Musk said he had heard it too, without evidence. What was actually published on Nov 30 was Anthropic research on a different family of encryption, and an independent group of cryptographers says that attack does not break today&#x27;s standards in practice.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">What They Said</span> #034 · December 1, 2026</p>
+  <h1>Did AI break the internet&#x27;s lock? A viral rumor, Musk&#x27;s reply, and what experts actually found</h1>
+  <p class="tldr"><strong>TL;DR</strong> A rumor that an AI lab had broken RSA-2048 spread on X, and Elon Musk said he had heard it too, without evidence. What was actually published on Nov 30 was Anthropic research on a different family of encryption, and an independent group of cryptographers says that attack does not break today's standards in practice.</p>
+  <article>
+<h2>The background</h2>
+<p>Encryption scrambles data so only the intended person can read it. RSA is a long-used lock that is safe because splitting a huge number into its prime factors is extremely hard. According to a researcher quoted by SiliconANGLE, speculation began with a Nov 15 post with no evidence about a different signature method, then grew into claims about factoring large numbers. A widely shared post said rumors were going round that a top lab had cracked 2048-bit RSA; it named no lab and no source.</p>
+<h2>What was said</h2>
+<p>In a reply on Nov 29, Musk wrote: "I've heard this from a few people." He gave no evidence or detail. He was replying to a Nov 27 post saying rumors were still going round that a frontier lab had cracked 2048-bit RSA. Separately, scientist Scott Aaronson wrote on Nov 25 that he had heard from several sources that labs held major unpublished results, some in cryptography; he warned details may be garbled. So "no concern at all" would overstate the calm.</p>
+<h2>What really came out</h2>
+<p>On Nov 29, the Cryptography Incident Review Group (CIRG), 21 academic and industry cryptographers, appeared online to review claims like this. On Nov 30, Anthropic released theory papers on "lattice" cryptography, a newer family of locks meant to resist quantum computers, and says unreleased Claude models helped find the results (lab-reported). CIRG, which received the findings on Nov 16, says the attack is quantum and affects some structured-lattice problems behind two US standards, ML-KEM (key exchange) and ML-DSA (signatures). Against those standards it needs far more computing than the best attacks already known, a scale CIRG calls "galactic". It found no improvement in ordinary, non-quantum attacks on mainstream lattice systems. Anthropic's own post says it tested whether the method could become a practical threat to deployed systems and it could not; it still calls ML-KEM and ML-DSA two of the strongest methods available. It also says the results lower its long-term confidence in structured lattices, while its other three papers raise confidence in unstructured ones. It shared the findings in draft with the outside group and the US government before publishing.</p>
+<h2>Hype check</h2>
+<p>MIT cryptographer Vinod Vaikuntanathan, a CIRG member, wrote on Nov 29 that some rumors are "blown up, others flat out wrong", while urging researchers to test today's systems with strong AI and keep backup plans ready. CyberInsider and Implicator report that the papers offer no evidence of an RSA break. CIRG's statement does not mention RSA. That means the RSA rumor is unproven, not disproved. CIRG expects the new attack to be improved and advises organizations to keep moving to post-quantum cryptography, use combined ("hybrid") methods, and be able to swap methods quickly.</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>Nothing to switch off or replace because of this research. Keep your devices and apps updated. And before sharing a scary AI claim, ask who published it, who checked it, and what it actually affects.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://cirg.org/statements/1/">CIRG statement 1 (Nov 30)</a></li>
+<li><a href="https://x.com/elonmusk/status/2127095392907248028">Musk's reply on X (Nov 29)</a></li>
+<li><a href="https://siliconangle.com/2026/11/29/cryptography-researchers-form-new-group-amid-rising-speculation-about-ais-ability-to-break-encryption/">SiliconANGLE: Cryptography researchers form new group</a></li>
+<li><a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">CyberScoop: Cryptography incident review group</a></li>
+<li><a href="https://cyberinsider.com/anthropic-claude-quantum-algorithm-post-quantum-cryptography/">CyberInsider: Anthropic Claude and post-quantum cryptography</a></li>
+<li><a href="https://www.implicator.ai/anthropic-releases-set-mathematical-results-lattice/">Implicator: Anthropic releases lattice results</a></li>
+<li><a href="https://scottaaronson.blog/?p=10379">Scott Aaronson's blog (Nov 25)</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>
