@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run Qwen4 on your own laptop, with a 1M-token memory — AI Anchor Daily #083</title>
+<meta name="description" content="You can now run Qwen4 on your own laptop, with a 1M-token memory.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">AI HOW-TO</span> #083 · December 8, 2026</p>
+  <h1>Run Qwen4 on your own laptop, with a 1M-token memory</h1>
+  <p class="tldr"><strong>TL;DR</strong> You can now run Qwen4 on your own laptop, with a 1M-token memory.</p>
+  <article>
+<h2>The story</h2>
+<p>Google's LiteRT-LM runtime supports the open Qwen4-35B-A3B model from day one. One .litertlm file runs on Mac, Windows and Linux.</p>
+<ul>
+<li>Context: 256K tokens by default, up to 1M. A context is how much text the model can keep in mind at once.</li>
+<li>Reads images like screenshots, receipts and charts, and can call tools.</li>
+<li>Works as an OpenAI-compatible server, so apps like Open WebUI plug right in.</li>
+</ul>
+<h2>Hardware</h2>
+<p>a Mac with 36 GB or more of memory, or a PC GPU with 24 GB or more (plus 32 GB system RAM). CPU-only needs 32 GB RAM.</p>
+<h2>Start</h2>
+<p>uv tool install litert-lm-nightly, then pull litert-community/Qwen4-35B-A3B. Short on memory? Add --max-num-tokens=32768.</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>A strong, private AI assistant can now live entirely on your own computer.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://huggingface.co/blog/litert-community/qwen4-in-litertlm">huggingface.co</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>

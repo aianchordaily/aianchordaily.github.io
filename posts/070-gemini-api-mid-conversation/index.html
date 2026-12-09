@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Change an agent&#x27;s rules mid-chat, without breaking the cache — AI Anchor Daily #070</title>
+<meta name="description" content="Gemini API now lets you change an agent&#x27;s rules in the middle of a conversation, without breaking the prompt cache.
+The story. New (preview, Interactions API, Dec 3, 2026):
+- Send a systeminput step at any turn, with new system instructions or tool changes.
+- It carries the same authority as your top-level system instruction and outranks user messages.
+- Earlier turns stay cached, so the model doesn&#x27;t reprocess the whole history.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">BUILDER&#x27;S CORNER</span> #070 · December 6, 2026</p>
+  <h1>Change an agent&#x27;s rules mid-chat, without breaking the cache</h1>
+  <p class="tldr"><strong>TL;DR</strong> Gemini API now lets you change an agent's rules in the middle of a conversation, without breaking the prompt cache.
+<strong>The story.</strong> New (preview, Interactions API, Dec 3, 2026):
+- Send a system_input step at any turn, with new system instructions or tool changes.
+- It carries the same authority as your top-level system instruction and outranks user messages.
+- Earlier turns stay cached, so the model doesn't reprocess the whole history.</p>
+  <article>
+<h2>How</h2>
+<p>pass previous_interaction_id, place system_input right before user_input, and keep your top-level system_instruction unchanged.</p>
+<h2>Why it matters</h2>
+<p>long-running agents see rules and permissions change (think: a deploy freeze). Before, you either sent rules as a user message (weaker, easy to imitate) or rewrote the system prompt (cache gone, more cost and latency).</p>
+<p>Prompt cache = reusing tokens the model already processed, so repeat context is cheaper and faster.</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>If you build long-running agents on Gemini, this saves money and closes a prompt-injection gap.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/">blog.google</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>

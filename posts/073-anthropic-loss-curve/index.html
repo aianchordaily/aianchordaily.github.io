@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anthropic shares its loss curve: Claude 1 → today — AI Anchor Daily #073</title>
+<meta name="description" content="Anthropic just published its pretraining loss curve, from Claude 1 to today&#x27;s internal models. Labs almost never share this.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">RESEARCH DECODED</span> #073 · December 6, 2026</p>
+  <h1>Anthropic shares its loss curve: Claude 1 → today</h1>
+  <p class="tldr"><strong>TL;DR</strong> Anthropic just published its pretraining loss curve, from Claude 1 to today's internal models. Labs almost never share this.</p>
+  <article>
+<h2>The story</h2>
+<p>The context (Dec 4, 2026, by co-founder Jared Kaplan):
+- Last month OpenAI's chief scientist Jakub Pachocki shared OpenAI's loss trend and proposed "common limits": labs would agree not to cross a level until they can monitor AI behaviour well enough.
+- Anthropic answered with its own curve and a view on whether loss works as that limit.</p>
+<p>Pretraining loss (often shown as "perplexity") = how well the raw model predicts text before any RL training. Lower is better.</p>
+<p>Kaplan's three problems with loss as a limit:
+1. It misses RL. Large-scale reinforcement learning added big capability gains with almost no change in loss.
+2. It's easy to game. A lab can make loss look worse without making the model weaker.
+3. Capping only pretraining would push labs to scale RL instead, which may be the riskier path.</p>
+<h2>One surprising data point</h2>
+<p>most Claude models released this year were trained with less than 1e26 FLOPs.</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>Watch for capability measures like the Epoch Capabilities Index (ECI), not just compute or loss, when you read about AI limits.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://anthropic.com/research/measuring-capabilities-pacing-frontier">anthropic.com</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>

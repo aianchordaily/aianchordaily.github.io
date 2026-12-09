@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How OpenAI checks if a model behaves as intended — AI Anchor Daily #074</title>
+<meta name="description" content="How do you know an AI model will behave as intended? OpenAI explained how it measures alignment.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">RESEARCH DECODED</span> #074 · December 6, 2026</p>
+  <h1>How OpenAI checks if a model behaves as intended</h1>
+  <p class="tldr"><strong>TL;DR</strong> How do you know an AI model will behave as intended? OpenAI explained how it measures alignment.</p>
+  <article>
+<h2>The story</h2>
+<p>The problem: you can't test a model in every possible situation. So labs use proxies, and the big question is whether those proxies carry over to real life.</p>
+<h2>OpenAI's three methods (Dec 3, 2026)</h2>
+<ol>
+<li>Static evals: fixed tests tracked across model versions. Good for comparing models and catching regressions. Weakness: "metagaming", where a model reasons about how it's being tested.</li>
+<li>Monitoring in training and deployment: watch real tasks with real tools, including deployment simulations. Finds surprises, but rare failures need a lot of observation.</li>
+<li>Adversarial auditing: AI agents actively try to make the model misbehave. Finds serious failures, but can't say how often they'd happen in production.</li>
+</ol>
+<p>Together they give stronger evidence than any one alone.</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>If you ship AI features, pair your evals with real-usage monitoring and red-teaming. One benchmark is not proof.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://openai.com/index/how-we-measure-alignment/">openai.com</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>

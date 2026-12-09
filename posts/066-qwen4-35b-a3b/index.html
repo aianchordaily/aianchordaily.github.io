@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qwen4 is here: 35B MoE, 3B active, Apache 2.0 — AI Anchor Daily #066</title>
+<meta name="description" content="Qwen4 is out, and the first open model is small enough to run at home.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">NEW MODEL</span> #066 · December 6, 2026</p>
+  <h1>Qwen4 is here: 35B MoE, 3B active, Apache 2.0</h1>
+  <p class="tldr"><strong>TL;DR</strong> Qwen4 is out, and the first open model is small enough to run at home.</p>
+  <article>
+<h2>The story</h2>
+<p>Qwen4-35B-A3B (Alibaba's Qwen team, on Hugging Face):
+- 35B parameters in total, but only 3B are active per token. That's mixture-of-experts (MoE).
+- Apache 2.0: download it, fine-tune it, use it commercially.
+- Native 1,048,576-token context. It takes text, images and video.
+- A hybrid design: 3 Gated DeltaNet (linear attention) layers for each sparse-attention layer, so the KV cache stays small.</p>
+<h2>Qwen's own benchmarks</h2>
+<p>it wins DeepSWE v1.1 (61.8) and NL2Repo (51.7) against the bigger Qwen3.8-Flash-Next. It loses Terminal Bench 4.1 and FrontierCode-AA 2.0.</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>A strong local coding and agent model with a real open licence. GGUF builds are already trending for llama.cpp.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">huggingface.co</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>

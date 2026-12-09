@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub now blocks pull_request_target by default — AI Anchor Daily #072</title>
+<meta name="description" content="If fork pull requests stopped triggering your GitHub Actions, this is why.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">AI &amp; SECURITY</span> #072 · December 6, 2026</p>
+  <h1>GitHub now blocks pull_request_target by default</h1>
+  <p class="tldr"><strong>TL;DR</strong> If fork pull requests stopped triggering your GitHub Actions, this is why.</p>
+  <article>
+<h2>The story</h2>
+<p>Since Dec 2, 2026, GitHub Actions blocks pull_request_target workflows by default in affected public repositories, unless a GitHub Actions event policy explicitly allows them.</p>
+<h2>Why</h2>
+<p>pull_request_target runs in the base repo's context with access to its secrets. If the workflow checks out and runs code from a fork, an attacker's PR can steal secrets or take over your build pipeline. This matters even more now that AI agents open and review PRs.</p>
+<h2>Who</h2>
+<p>affected public repos on GitHub Free, Team and Enterprise Cloud. Private and internal repos are not affected, and existing event policies still apply.</p>
+<h2>What to do</h2>
+<ul>
+<li>Check Policy insights for blocked workflow runs.</li>
+<li>Use pull_request instead where you can.</li>
+<li>If you truly need pull_request_target, add an event policy scoped to specific workflow files, and only after confirming it never runs untrusted code with secrets or a privileged token.</li>
+</ul>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>If you maintain an open-source repo, check your workflows now and switch to pull_request where you can.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://github.blog/changelog/">github.blog</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>

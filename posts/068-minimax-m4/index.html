@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiniMax M4: a huge new model built for scarce chips — AI Anchor Daily #068</title>
+<meta name="description" content="MiniMax just launched M4: 2.74 trillion parameters, and a price that undercuts most flagship models.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">NEW MODEL</span> #068 · December 6, 2026</p>
+  <h1>MiniMax M4: a huge new model built for scarce chips</h1>
+  <p class="tldr"><strong>TL;DR</strong> MiniMax just launched M4: 2.74 trillion parameters, and a price that undercuts most flagship models.</p>
+  <article>
+<h2>The story</h2>
+<p>The facts (MiniMax's blog, Dec 3, 2026):
+- Mixture-of-experts: 2.74T total parameters, 66B active per token. 1M-token context, natively multimodal.
+- API price: $0.80 per million input tokens, $3.10 output, $0.05 cached input.
+- On MiniMax's own chart it leads open-weight peers (Kimi K3.1, DeepSeek V4.1, GLM 5.3), but trails Claude Opus 5.5 and Fable 5.2. FrontierCode-AA 2.0: 33.0 vs 46.9 for Opus 5.5.
+- Weights: promised after safety evaluations. Not released yet.</p>
+<h2>For builders</h2>
+<p>MSA2 sparse attention cuts KV cache per token by 4x, and MFlashKV moves most of the cache to SSD. That's how they work around limited GPU memory (HBM).</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>If price per task matters more than the last few points of quality, M4 is worth a test. Wait for independent evals before you switch.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://minimax.io/blog/m4">minimax.io</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>
