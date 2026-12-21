@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A small AI model learned desk tasks in a simulation, then ran a real robot arm — AI Anchor Daily #146</title>
+<meta name="description" content="Robot news: a small AI model learned desk tasks in a simulation, then ran a real low-cost robot arm.">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
+  <a href="/posts/">All posts</a>
+</header>
+<main class="post">
+  <p class="meta"><span class="pill">Lab Watch</span> #146 · December 15, 2026</p>
+  <h1>A small AI model learned desk tasks in a simulation, then ran a real robot arm</h1>
+  <p class="tldr"><strong>TL;DR</strong> Robot news: a small AI model learned desk tasks in a simulation, then ran a real low-cost robot arm.</p>
+  <article>
+<h2>The story</h2>
+<p>Multiverse Computing shared on Dec 15, 2026 how its Ash model (1.51B parameters) drives an SO-101 arm from an 8 GB NVIDIA Jetson board.</p>
+<p>How it learned:</p>
+<ol>
+<li>A program did each task in a virtual copy of the desk.</li>
+<li>NVIDIA Cosmos re-drew those clips so they look like the real desk.</li>
+<li>The model was fine-tuned on a few hundred of these clips, with no human demos.</li>
+</ol>
+<h2>The proof</h2>
+<p>on a desktop GPU, Ash decides in about 78 milliseconds vs 131 for the original model, using 2.3x less memory (lab-reported). Success rates have not been measured yet.</p>
+  </article>
+  <section class="takeaway">
+    <h2>What this means for you</h2>
+<p>This shows a small model can run a low-cost robot arm on a modest board. It is research, and success rates have not been measured yet.</p>
+  </section>
+  <section class="sources">
+    <h2>Sources</h2>
+<ul>
+<li><a href="https://huggingface.co/blog">huggingface.co</a></li>
+</ul>
+  </section>
+</main>
+<footer class="foot">
+  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
+</footer>
+</body>
+</html>
