@@ -5,8 +5,6 @@ const run=v=>{if(!v.src)v.src=v.dataset.src;if(still){v.pause();v.controls=!v.cl
 const io=new IntersectionObserver(es=>es.forEach(x=>{const v=x.target;if(x.isIntersecting){seen.add(v);if(!still||v.src)run(v)}else{seen.delete(v);v.pause()}}),{rootMargin:'100px'});vids.forEach(v=>io.observe(v));
 const stop=q('#still'),show=()=>{root.classList.toggle('still',still);if(stop)stop.textContent=still?'Play moving pictures':'Pause moving pictures'};show();
 if(stop)stop.onclick=()=>{still=!still;try{localStorage.still=still?'1':'0'}catch{}show();vids.forEach(v=>{if(still)v.pause();else if(seen.has(v))run(v)})};
-if(!still&&'IntersectionObserver' in window){const rooms=qa('.room');rooms.forEach(r=>r.classList.add('dim'));const on=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.remove('dim');on.unobserve(x.target)}}),{threshold:.3});rooms.forEach(r=>on.observe(r))}
-const m=q('.min');if(m&&matchMedia('(min-width:960px)').matches)m.open=true;
 const s=q('.slides');if(s){const go=d=>s.scrollBy({left:d*(q('li',s).offsetWidth+14),behavior:still?'auto':'smooth'});qa('[data-go]').forEach(b=>b.onclick=()=>go(+b.dataset.go));s.onkeydown=k=>{if(k.key==='ArrowRight'){k.preventDefault();go(1)}if(k.key==='ArrowLeft'){k.preventDefault();go(-1)}}}
 const b=q('.bolt');if(b){const f=JSON.parse(b.dataset.faces);let i=0;b.onclick=()=>{const g=q('img',b);if(g){i=(i+1)%f.length;g.src=f[i]}}}
 const P=window.POSTS,box=q('#q');if(!P||!box)return;const base=box.dataset.base,tail=box.dataset.tail;
