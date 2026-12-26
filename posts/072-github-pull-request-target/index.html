@@ -3,47 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GitHub now blocks pull_request_target by default — AI Anchor Daily #072</title>
+<title>GitHub now blocks pull_request_target by default, AI Anchor Daily</title>
 <meta name="description" content="If fork pull requests stopped triggering your GitHub Actions, this is why.">
-<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/site.css">
+<meta name="theme-color" content="#0b1f33">
+<link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../assets/fonts/sg.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/look.css">
+<!-- SHARE:START -->
+<link rel="canonical" href="https://aianchordaily.github.io/posts/072-github-pull-request-target/">
+<link rel="alternate" type="application/rss+xml" title="AI Anchor Daily" href="/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AI Anchor Daily">
+<meta property="og:title" content="GitHub now blocks pull_request_target by default">
+<meta property="og:description" content="If fork pull requests stopped triggering your GitHub Actions, this is why.">
+<meta property="og:url" content="https://aianchordaily.github.io/posts/072-github-pull-request-target/">
+<meta property="og:image" content="https://aianchordaily.github.io/posts/072-github-pull-request-target/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GitHub now blocks pull_request_target by default">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-06">
+<!-- SHARE:END -->
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="/"><img src="/assets/brand/logo-mark.svg" alt="" width="40" height="32"> AI Anchor <span>Daily</span></a>
-  <a href="/posts/">All posts</a>
-</header>
-<main class="post">
-  <p class="meta"><span class="pill">AI &amp; SECURITY</span> #072 · December 6, 2026</p>
-  <h1>GitHub now blocks pull_request_target by default</h1>
-  <p class="tldr"><strong>TL;DR</strong> If fork pull requests stopped triggering your GitHub Actions, this is why.</p>
-  <article>
+<a class="skip" href="#main">Skip to the stories</a>
+<header class="top"><div class="w"><a class="logo" href="../../"><svg viewBox="0 4 124 92" width="43" height="32" aria-hidden="true"><path d="M8 88 34 14 60 88" stroke="#0b1f33" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" fill="none"/><path d="M19 62h30" stroke="#0b1f33" stroke-width="10" stroke-linecap="round"/><circle cx="96" cy="16" r="7" stroke="#16877d" stroke-width="6" fill="none"/><path d="M96 26v60M84 36h24M76 68q2 20 20 21 18-1 20-21" stroke="#16877d" stroke-width="6.500" stroke-linecap="round" fill="none"/></svg>AI Anchor Daily</a><span class="t">Your steady guide through the AI chaos</span><nav aria-label="Main"><a class="x" href="../../#rooms">Rooms</a><a class="y" href="../../try/">Try it</a><a class="x" href="../../words/">AI words</a><a class="x" href="../../about/">About</a><a href="../../posts/">Search</a></nav></div></header>
+<main id="main">
+<!-- POST {"series": "AI & SECURITY", "date": "2026-12-06"} -->
+<nav class="back" aria-label="Back"><div class="w"><a href="../../"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>Back to the building</a><a href="../../rooms/safety/">Safety desk</a></div></nav><section class="hero" style="--wall:#f3d3e4;--deep:#8d2a63"><div class="w g"><div><span class="tag">Post 072</span><h1>GitHub now blocks pull_request_target by default</h1><div class="ans"><b>The short answer</b>If fork pull requests stopped triggering your GitHub Actions, this is why.</div></div><div class="pic solo"><div class="stk"><img src="../../assets/art/shield.webp" alt=""><img src="../../assets/art/scales.webp" alt=""></div></div></div></section>
+<section class="sec" style="padding-top:40px;--wall:#f3d3e4;--deep:#8d2a63"><div class="w read"><div class="txt"><h2>The full story</h2><article>
 <h2>The story</h2>
 <p>Since Dec 2, 2026, GitHub Actions blocks pull_request_target workflows by default in affected public repositories, unless a GitHub Actions event policy explicitly allows them.</p>
 <h2>Why</h2>
-<p>pull_request_target runs in the base repo's context with access to its secrets. If the workflow checks out and runs code from a fork, an attacker's PR can steal secrets or take over your build pipeline. This matters even more now that AI agents open and review PRs.</p>
+<p>Pull_request_target runs in the base repo's context with access to its secrets. If the workflow checks out and runs code from a fork, an attacker's PR can steal secrets or take over your build pipeline. This matters even more now that AI agents open and review PRs.</p>
 <h2>Who</h2>
-<p>affected public repos on GitHub Free, Team and Enterprise Cloud. Private and internal repos are not affected, and existing event policies still apply.</p>
+<p>Affected public repos on GitHub Free, Team and Enterprise Cloud. Private and internal repos are not affected, and existing event policies still apply.</p>
 <h2>What to do</h2>
 <ul>
 <li>Check Policy insights for blocked workflow runs.</li>
 <li>Use pull_request instead where you can.</li>
 <li>If you truly need pull_request_target, add an event policy scoped to specific workflow files, and only after confirming it never runs untrusted code with secrets or a privileged token.</li>
 </ul>
-  </article>
-  <section class="takeaway">
-    <h2>What this means for you</h2>
+</article><div class="mean"><h2>What it means for you</h2><section class="takeaway">
 <p>If you maintain an open-source repo, check your workflows now and switch to pull_request where you can.</p>
-  </section>
-  <section class="sources">
-    <h2>Sources</h2>
+</section></div><h2>Where this comes from</h2><section class="sources">
 <ul>
-<li><a href="https://github.blog/changelog/">github.blog</a></li>
+<li><a target="_blank" rel="noopener" href="https://github.blog/changelog/">github.blog</a></li>
 </ul>
-  </section>
+</section></div><aside class="side"><div class="reel"><h2>See it on Instagram</h2><p>This story is also a swipe post on our page.</p><a class="btn" href="https://www.instagram.com/aianchordaily/" target="_blank" rel="noopener">Open Instagram</a></div><div class="box"><h2>Words in this story</h2><div class="chips"><a href="../../words/#context-window">Context window</a><a href="../../words/#open-source">Open-source</a><a href="../../words/#ai-agent">AI agent</a><a href="../../words/#token">Token</a></div></div><div class="box"><h2>More about</h2><div class="chips"><a href="../../companies/github/">GitHub</a><a href="../../companies/microsoft/">Microsoft</a></div></div></aside></div></section>
+<section class="sec" style="padding-top:0"><div class="w"><h2>Read next</h2><div class="cards three"><a class="card" href="../../posts/065-crypto-joint-statement/" style="--wall:#f3d3e4;--deep:#8d2a63"><span class="th d"><img src="../../assets/art/scales.webp" alt="" loading="lazy"></span><div><p class="meta">Post 065</p><h3>OpenAI and Anthropic: our models found crypto weaknesses</h3><p>OpenAI and Anthropic just put out a joint statement: while testing unreleased models, each lab found weaknesses in some of the cryptography that protects the internet.</p></div></a><a class="card" href="../../posts/059-openai-cyber-ai-on-aws/" style="--wall:#f3d3e4;--deep:#8d2a63"><span class="th d"><img src="../../assets/art/scales.webp" alt="" loading="lazy"></span><div><p class="meta">Post 059</p><h3>Banks now use OpenAI&#x27;s &#x27;hacker&#x27; AI to find their own weak spots</h3><p>At AWS re:Invent (Dec 1, 2026), OpenAI expanded its AWS partnership.</p></div></a><a class="card" href="../../posts/058-mistral-ai-watermark-verify/" style="--wall:#f3d3e4;--deep:#8d2a63"><span class="th d"><img src="../../assets/art/shield.webp" alt="" loading="lazy"></span><div><p class="meta">Post 058</p><h3>Mistral now hides a watermark in its AI output, and you can check it</h3><p>On Dec 2, 2026, Mistral started marking AI output with an invisible watermark and signed metadata, and opened a public page to check files.</p></div></a></div></div></section>
+<section class="sec" style="padding-top:0"><div class="w"><nav class="pn" aria-label="Other stories"><a href="../../posts/071-claude-platform-terraform/"><small>Older story</small>Claude Platform as code: an official Terraform provider</a><a href="../../posts/073-anthropic-loss-curve/"><small>Newer story</small>Anthropic shares its loss curve: Claude 1 → today</a></nav><p style="margin-top:22px"><a class="btn" href="../../">Back to the building</a></p></div></section>
 </main>
-<footer class="foot">
-  <p>Follow <a href="https://www.instagram.com/aianchordaily/">@aianchordaily</a> on Instagram, <a href="https://www.threads.net/@aianchordaily">Threads</a> and <a href="https://x.com/aianchordaily">X</a> · Your steady guide through the AI chaos</p>
-</footer>
+<footer><div class="w"><div><b>AI Anchor Daily</b><p>Your steady guide through the AI chaos. Follow <a href="https://www.instagram.com/aianchordaily/" target="_blank" rel="noopener">@aianchordaily</a> on Instagram.</p></div><div><button class="btn" id="still" type="button">Pause moving pictures</button></div><nav aria-label="More"><a href="../../try/">Try it yourself</a><a href="../../words/">AI words</a><a href="../../companies/">Companies</a><a href="../../posts/">All stories</a><a href="../../about/">About</a></nav><nav aria-label="Rooms"><a href="../../rooms/robots/">Robot lab</a><a href="../../rooms/models/">Model room</a><a href="../../rooms/home/">Living room</a><a href="../../rooms/health/">Health room</a><a href="../../rooms/garage/">Garage</a><a href="../../rooms/safety/">Safety desk</a><a href="../../rooms/try/">Workshop</a><a href="../../rooms/studio/">Studio</a><a href="../../rooms/builders/">Builders&#x27; room</a><a href="../../rooms/power/">Engine room</a><a href="../../rooms/science/">Science lab</a><a href="../../rooms/work/">Office and school</a></nav></div></footer>
+<script src="../../assets/look.js"></script>
 </body>
 </html>
